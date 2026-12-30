@@ -8,6 +8,8 @@ Ressourcenpaket für unseren gemeinsamen Minecraft-Server (Java Edition 26.3, Pa
   wird als Cowboyhut angezeigt (in der Hand und auf dem Kopf). Das Kürbis-Overlay beim Tragen ist ausgeblendet.
 - **Rote Rohrzange**: Ein Totem der Unsterblichkeit, das im Amboss „Rohrzange“ oder „Rote Rohrzange“ heißt,
   wird als 3D-Rohrzange angezeigt. Die Totem-Funktion bleibt unverändert.
+- **Boomer Energy**: Ein Totem der Unsterblichkeit, das im Amboss „Boomer Energy“ heißt, wird als weiße
+  3D-Energydose angezeigt. Die Totem-Funktion bleibt unverändert.
 - **Werkzeugkiste**: Eine Shulkerkiste, die im Amboss „Werkzeugkiste“ oder „Werkzeugkasten“ heißt, wird als
   3D-Werkzeugkiste in der Farbe der Shulkerkiste angezeigt (normale Shulkerkiste = klassisch rot).
   Gilt nur für das Item (Inventar, Hand, Boden, Rahmen); eine platzierte Kiste bleibt eine Shulkerkiste.

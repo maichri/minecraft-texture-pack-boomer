@@ -15,6 +15,18 @@
           "type": "minecraft:model",
           "model": "christoph:item/rohrzange"
         }
+      },
+      {
+        "when": [
+          "Boomer Energy",
+          "boomer energy",
+          "Boomer energy",
+          "BOOMER ENERGY"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "christoph:item/boomer_energy"
+        }
       }
     ],
     "fallback": {
